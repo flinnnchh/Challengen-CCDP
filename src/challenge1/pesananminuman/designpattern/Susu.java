@@ -12,6 +12,6 @@ public class Susu extends TambahanMinuman {
 
     @Override
     public int getHarga() {
-        return minuman.getHarga() + 4000;
+        return minuman.getHarga() + 5000;
     }
 }

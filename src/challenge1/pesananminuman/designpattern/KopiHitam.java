@@ -5,7 +5,6 @@ public class KopiHitam implements Minuman {
     public String getDeskripsi() {
         return "Kopi Hitam";
     }
-
     @Override
     public int getHarga() {
         return 10000;

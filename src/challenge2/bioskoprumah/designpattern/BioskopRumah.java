@@ -1,4 +1,4 @@
-package challenge2.bioskoprumah;
+package challenge2.bioskoprumah.designpattern;
 
 public class BioskopRumah {
     private Proyektor proyektor;

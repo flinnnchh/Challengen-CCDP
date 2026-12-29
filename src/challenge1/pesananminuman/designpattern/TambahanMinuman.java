@@ -1,4 +1,4 @@
-package challenge1.pesananminuman;
+package challenge1.pesananminuman.designpattern;
 
 public abstract class TambahanMinuman implements Minuman {
     protected Minuman minuman;

@@ -1,4 +1,4 @@
-package challenge2.bioskoprumah;
+package challenge2.bioskoprumah.nodesignpattern;
 
 public class Lampu {
     public void redupkan() {

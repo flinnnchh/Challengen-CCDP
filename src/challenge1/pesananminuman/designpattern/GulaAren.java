@@ -1,4 +1,4 @@
-package challenge1.pesananminuman;
+package challenge1.pesananminuman.designpattern;
 
 public class GulaAren extends TambahanMinuman {
     public GulaAren(Minuman minuman) {

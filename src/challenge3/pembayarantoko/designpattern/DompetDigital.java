@@ -1,4 +1,4 @@
-package challenge3.pembayarantoko;
+package challenge3.pembayarantoko.designpattern;
 
 public interface DompetDigital {
     int cekSaldo();

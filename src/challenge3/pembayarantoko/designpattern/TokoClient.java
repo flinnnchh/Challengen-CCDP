@@ -1,4 +1,4 @@
-package challenge3.pembayarantoko;
+package challenge3.pembayarantoko.designpattern;
 
 public class TokoClient {
     public static void main(String[] args) {

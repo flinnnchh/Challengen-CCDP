@@ -1,4 +1,4 @@
-package challenge2.bioskoprumah;
+package challenge2.bioskoprumah.designpattern;
 
 public class PenontonClient {
     public static void main(String[] args) {

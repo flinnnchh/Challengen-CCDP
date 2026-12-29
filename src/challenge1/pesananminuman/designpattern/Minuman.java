@@ -1,6 +1,6 @@
 package challenge1.pesananminuman.designpattern;
 
 public interface Minuman {
-    String getDeskripsi();
-    int getHarga();
+    public String getDeskripsi();
+    public int getHarga();
 }
